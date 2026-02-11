@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  z-index: 100;
+  height: 60px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 35px;
+  font-weight: 600;
+}
+.logo img{
+  border-radius: 50%;
+  height: 45px;
+  width: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+}
+
+
+/* Container */
+.join-container {
+  display: flex;
+  height: 100vh;
+  width: 1520px;
+}
+
+/* Left Image */
+.join-image {
+  flex: 1;
+  background-image: url("https://images.unsplash.com/photo-1507842217343-583bb7270b66");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  width: 800px;
+}
+
+.image-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+.image-overlay h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.image-overlay p {
+  font-size: 18px;
+  max-width: 400px;
+}
+
+/* Right Form */
+.join-form {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 80px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.join-form h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.join-form p {
+  margin-bottom: 30px;
+  color: #666;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #111827;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #1f2933;
+}
+
+.login-text {
+  margin-top: 25px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-text a {
+  color: #111827;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .join-container {
+    flex-direction: column;
+  }
+
+  .join-image {
+    height: 40vh;
+  }
+}

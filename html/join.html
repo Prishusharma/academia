@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Join Digital Library</title>
+  <link rel="stylesheet" href="../css/join.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="../photo/Screenshot 2026-01-19 213952.png"> Academia
+  </div>
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="aboutus.html">About</a></li>
+    <li><a href="join.html" class="nav-btn">Join Library</a></li>
+  </ul>
+</nav>
+
+<section class="join-container">
+
+  <!-- Left Image Section -->
+  <div class="join-image">
+    <div class="image-overlay">
+      <h1>Join Our Library</h1>
+      <p>Access thousands of books and authors worldwide.</p>
+    </div>
+  </div>
+
+  <!-- Right Form Section -->
+  <div class="join-form">
+
+    <!-- SIGN UP FORM -->
+    <div id="signupBox">
+      <h2>Create Your Membership</h2>
+      <p>Fill in the form to become a library member.</p>
+
+      <form>
+        <div class="input-group">
+          <input type="text" placeholder="Full Name" required>
+        </div>
+
+        <div class="input-group">
+          <input type="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="input-group">
+          <input type="password" placeholder="Password" required>
+        </div>
+
+        <div class="input-group">
+          <input type="password" placeholder="Confirm Password" required>
+        </div>
+
+        <button type="submit">Join Library</button>
+      </form>
+
+      <p class="login-text">
+        Already a member?
+        <a href="#" onclick="showLogin()">Sign in</a>
+      </p>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div id="loginBox" style="display:none;">
+      <h2>Welcome Back</h2>
+      <p>Login to access your library account.</p>
+
+      <form>
+        <div class="input-group">
+          <input type="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="input-group">
+          <input type="password" placeholder="Password" required>
+        </div>
+
+        <button type="submit">Sign In</button>
+      </form>
+
+      <p class="login-text">
+        Not a member yet?
+        <a href="#" onclick="showSignup()">Create account</a>
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  function showLogin() {
+    document.getElementById("signupBox").style.display = "none";
+    document.getElementById("loginBox").style.display = "block";
+  }
+
+  function showSignup() {
+    document.getElementById("loginBox").style.display = "none";
+    document.getElementById("signupBox").style.display = "block";
+  }
+</script>
+
+</body>
+</html>

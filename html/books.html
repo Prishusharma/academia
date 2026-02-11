@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Books | Digital Library</title>
+  <link rel="stylesheet" href="../css/book.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+     <div class="logo"><img src="../photo/Screenshot 2026-01-19 213952.png">   Academia</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="aboutus.html">About</a></li>
+      <li><a href="join.html" class="nav-btn">Join Library</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header class="hero">
+    <h1>Library Books</h1>
+    <p>Browse, check availability, borrow & return books</p>
+    <input type="text" id="searchInput" placeholder="Search by title or author..." oninput="searchBooks()">
+  </header>
+
+  <!-- Categories -->
+  <section id="categories" class="categories">
+    <h2>Categories</h2>
+    <div class="category-grid">
+      <div onclick="openCategory('romance')">Romance</div>
+<div onclick="openCategory('thriller')">Thriller</div>
+<div onclick="openCategory('academics')">Academics</div>
+<div onclick="openCategory('classics')">Classics</div>
+<div onclick="openCategory('fantasy')">Fantasy</div>
+<div onclick="openCategory('scifi')">Sci-Fi</div>
+<div onclick="openCategory('nepali')">Nepali</div>
+    </div>
+
+
+
+  </section>
+
+  <!-- Books Section -->
+  <section id="booksSection" class="books hidden">
+    <button class="back" onclick="goBack()">← Back to Categories</button>
+    <h2 id="categoryTitle"></h2>
+    <div id="booksGrid" class="books-grid"></div>
+  </section>
+
+  <script src="../js/book2.js"></script>
+</body>
+</html>

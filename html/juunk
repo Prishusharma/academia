@@ -1,0 +1,11 @@
+
+<div class="category" data-category="thriller">🔪 Thriller</div>
+<div class="category" data-category="romance">❤️ Romance</div>
+<div class="category" data-category="fantasy">🐉 Fantasy</div>
+
+<div class="category" data-category="selfhelp">🌱 Self Help</div>
+
+
+<div class="category" data-category="scifi">🚀 Sci‑Fi</div>
+</div>
+onclick="openCategory('Thriller')
